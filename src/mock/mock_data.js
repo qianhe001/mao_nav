@@ -1157,6 +1157,13 @@ export const mockData = {
           "url": "https://box.simular.ai/",
           "description": "web远程服务器 root权限",
           "icon": "https://www.faviconextractor.com/favicon/box.simular.ai"
+        },
+        {
+          "id": "site-1795489725323",
+          "name": "altare",
+          "url": "https://console.altare.gg/",
+          "description": "免费服务器 可以一直开着只有22端口 discord登录",
+          "icon": ""
         }
       ]
     },
