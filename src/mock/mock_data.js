@@ -258,6 +258,13 @@ export const mockData = {
           "url": "https://aifreeforever.com/",
           "description": "免费生图",
           "icon": ""
+        },
+        {
+          "id": "site-1796357071984",
+          "name": "duck.ai",
+          "url": "https://duck.ai/",
+          "description": "作为web聊天提问可以没有agent能力",
+          "icon": "https://www.faviconextractor.com/favicon/duck.ai"
         }
       ]
     },
