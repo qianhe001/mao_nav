@@ -1207,6 +1207,13 @@ export const mockData = {
           "url": "https://shifter.io/cn/web-proxy",
           "description": "非常纯洁代理注册muse 一流",
           "icon": ""
+        },
+        {
+          "id": "site-1797834357388",
+          "name": "enzonic免费订阅",
+          "url": "https://proxy.enzonic.com/zh/app",
+          "description": "免费欧洲北美节点，速度慢",
+          "icon": "https://www.faviconextractor.com/favicon/proxy.enzonic.com"
         }
       ]
     },
