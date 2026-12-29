@@ -1221,6 +1221,13 @@ export const mockData = {
           "url": "https://github.com/KJGX66F/HomeGuardian",
           "description": "住宅守护免费vpn",
           "icon": "https://www.faviconextractor.com/favicon/github.com"
+        },
+        {
+          "id": "site-1798547759848",
+          "name": "usquevpn",
+          "url": "https://github.com/GeorgeXie2333/usque-app",
+          "description": "usque-app免费vpn",
+          "icon": "https://www.faviconextractor.com/favicon/github.com"
         }
       ]
     },
