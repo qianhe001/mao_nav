@@ -1214,6 +1214,13 @@ export const mockData = {
           "url": "https://proxy.enzonic.com/zh/app",
           "description": "免费欧洲北美节点，速度慢",
           "icon": "https://www.faviconextractor.com/favicon/proxy.enzonic.com"
+        },
+        {
+          "id": "site-1798547602724",
+          "name": "住宅守护",
+          "url": "https://github.com/KJGX66F/HomeGuardian",
+          "description": "住宅守护免费vpn",
+          "icon": "https://www.faviconextractor.com/favicon/github.com"
         }
       ]
     },
