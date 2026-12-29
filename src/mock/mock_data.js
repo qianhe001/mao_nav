@@ -1228,6 +1228,13 @@ export const mockData = {
           "url": "https://github.com/GeorgeXie2333/usque-app",
           "description": "usque-app免费vpn",
           "icon": "https://www.faviconextractor.com/favicon/github.com"
+        },
+        {
+          "id": "site-1798547966613",
+          "name": "WARP.yaml",
+          "url": "https://github.com/CMToolbox/WARP.yaml/tree/main",
+          "description": "通过cloudflare有自己家宽",
+          "icon": ""
         }
       ]
     },
